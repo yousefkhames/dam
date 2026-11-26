@@ -1,0 +1,1 @@
+{"name":"dam","version":"1.0.0","description":"Blood type chart, donation log and next-eligible-date reminder","scripts":{"test":"node tests/test.js"},"license":"MIT"}
