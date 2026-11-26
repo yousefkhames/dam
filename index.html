@@ -6,6 +6,8 @@
 <title>دم · Dam</title>
 <meta name="description" content="Blood type compatibility chart, donation log and next-eligible-date reminder. Private, in your browser.">
 <meta name="theme-color" content="#2a0b12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -26,5 +28,6 @@
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="logic.js"></script>
 <script src="app.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol!=='file:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
 </body>
 </html>
